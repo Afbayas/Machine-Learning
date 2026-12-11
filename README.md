@@ -17,3 +17,4 @@ Proyecto final de Machine Learning.
  
 La ejecución completa tarda unos 20 minutos.
  
+[![Abrir en Colab](https://colab.research.google.com/drive/1BBth1kSXgnww7RqZjxaNvJJukzlD6o91?usp=sharing)
